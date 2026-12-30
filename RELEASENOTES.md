@@ -1,5 +1,18 @@
 # Release notes
 
+### 1.1.0 (2026-12-30)
+
+*   Big refactor: shared common module between QuasiTV and QuasiTVSync
+*   Reworked scheduling options and added 2 new schedulers: Ordered, Episode Shuffle, Show Shuffle, Full Shuffle, Weighted Show Shuffle, Weighted Full Shuffle
+*   Recently-added sync feature
+*   Alternate hourly sync between full and recently-added runs
+*   Windows / MSI installer & packaging fixes
+*   Auth / token revocation fix
+*   Sync engine & scheduler fixes
+*   Web Admin: Default filter in channel screen is now ALL
+*   Web Admin: Reworked edit channel screen for new scheduling options (along with descriptions)
+*   Web Admin: Scrolling fixes on settings screen
+
 ### 1.0.3 (2026-09-10)
 
 *   Added windows installer
